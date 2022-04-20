@@ -1,4 +1,4 @@
-Welcome to the krish-adi.github.io wiki!
+# Kaggle's `.rendered_html` styling:
 
 ```css
 .rendered_html p {
